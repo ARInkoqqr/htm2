@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean Scene — Кофейня</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="home">
+  <div class="container">
+
+    <nav>
+      <a href="#home" class="logo">Bean Scene</a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Главная</a></li>
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+
+      <div class="nav-buttons">
+        <button class="btn-signin" data-action="login">Войти</button>
+        <button class="btn" data-action="register">Регистрация</button>
+        <button class="cart-button" data-action="cart">
+          🛒 <span id="cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <p class="hero-subtitle">Мы обеспечим ваше утро</p>
+      <h1>Кофе</h1>
+
+      <p class="hero-desc">
+        Лучше всего начинать день с чашки кофе.
+        Откройте для себя лучшие вкусы кофе.
+        Мы предлагаем только самое лучшее для наших клиентов.
+      </p>
+
+      <a href="#menu" class="btn">Заказать сейчас</a>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- DISCOVER -->
+<section class="discover" id="about">
+  <div class="container discover-inner">
+
+    <div class="discover-text">
+      <h2>Откройте для себя лучший кофе</h2>
+
+      <p>
+        Bean Scene — это кофейня, которая предлагает качественный кофе,
+        повышающий продуктивность и улучшающий настроение.
+        Выпить чашку кофе — хорошо, а выпить чашку настоящего кофе —
+        ещё лучше. Вы обязательно насладитесь нашим кофе!
+      </p>
+
+      <a href="#features" class="btn">Узнать больше</a>
+    </div>
+
+    <div class="discover-img">
+      <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&q=80" alt="Кофе">
+    </div>
+
+  </div>
+</section>
+
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="container">
+
+    <h2>Насладитесь новым блендом кофе</h2>
+
+    <p class="subtitle">
+      Исследуйте все вкусы кофе вместе с нами.
+      Всегда найдётся новая чашка, которую стоит попробовать.
+    </p>
+
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80" alt="Капучино">
+        <div class="card-body">
+          <h3>Капучино</h3>
+          <p>Кофе 50% | Молоко 50%</p>
+          <span class="price">850 ₸</span>
+          <button class="btn btn-sm order-btn">Заказать</button>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Латте">
+        <div class="card-body">
+          <h3>Латте</h3>
+          <p>Эспрессо | Молоко</p>
+          <span class="price">900 ₸</span>
+          <button class="btn btn-sm order-btn">Заказать</button>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=400&q=80" alt="Маккиато">
+        <div class="card-body">
+          <h3>Маккиато</h3>
+          <p>Эспрессо | Молочная пена</p>
+          <span class="price">800 ₸</span>
+          <button class="btn btn-sm order-btn">Заказать</button>
+        </div>
+      </div>
+
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&q=80" alt="Эспрессо">
+        <div class="card-body">
+          <h3>Эспрессо</h3>
+          <p>100% натуральный кофе</p>
+          <span class="price">700 ₸</span>
+          <button class="btn btn-sm order-btn">Заказать</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- WHY DIFFERENT -->
+<section class="why" id="features">
+  <div class="container">
+
+    <h2>Почему мы особенные?</h2>
+
+    <p class="subtitle">
+      Мы не просто готовим кофе — мы делаем ваш день лучше!
+    </p>
+
+    <div class="features">
+
+      <div class="feature">
+        <div class="icon">☕</div>
+        <h3>Отборные зёрна</h3>
+        <p>Зёрна, которые дают превосходный вкус.</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">🏅</div>
+        <h3>Высокое качество</h3>
+        <p>Мы предлагаем только высшее качество.</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">✨</div>
+        <h3>Необыкновенный вкус</h3>
+        <p>Кофе, какого вы ещё не пробовали.</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">💰</div>
+        <h3>Доступные цены</h3>
+        <p>Наши цены на кофе приятно удивляют.</p>
+      </div>
+
+    </div>
+
+    <div class="cta-box">
+      <p>Великие идеи начинаются с отличного кофе.</p>
+      <strong>Начните прямо сегодня!</strong>
+      <button class="btn" data-action="register">Присоединиться</button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- AMAZING MORNING -->
+<section class="amazing">
+  <div class="container amazing-inner">
+
+    <div class="amazing-text">
+      <h2>Получите шанс на удивительное утро</h2>
+
+      <p>
+        Мы даём вам уникальную возможность
+        ощутить лучшую жизнь с кофе.
+      </p>
+
+      <a href="#menu" class="btn">Заказать сейчас</a>
+    </div>
+
+    <div class="amazing-img">
+      <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&q=80" alt="Чашка кофе">
+    </div>
+
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="reviews">
+  <div class="container">
+
+    <h2>Отзывы о нашем кофе</h2>
+
+    <p class="subtitle">
+      Наши клиенты говорят о нас замечательные вещи.
+    </p>
+
+    <div class="testimonial-card">
+      <div class="quote">“</div>
+
+      <p>
+        Bean Scene — моя любимая кофейня!
+        Здесь очень вкусный кофе, приятная атмосфера
+        и отличный сервис. Обязательно вернусь снова!
+      </p>
+
+      <div class="author">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Клиент">
+        <strong>Джонни Томас</strong>
+        <span>Наш постоянный клиент</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SUBSCRIBE -->
+<section class="subscribe" id="subscribe">
+  <div class="container">
+
+    <h2>Подпишитесь на наши новости</h2>
+
+    <p>
+      Не пропустите новости, обновления и специальные предложения.
+    </p>
+
+    <form class="subscribe-form" id="subscribe-form">
+      <input
+        type="email"
+        id="email"
+        placeholder="Введите ваш email"
+        required
+      >
+
+      <button type="submit" class="btn">Подписаться</button>
+    </form>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer id="contacts">
+  <div class="container footer-inner">
+
+    <div class="footer-col">
+      <a href="#home" class="logo">Bean Scene</a>
+
+      <p>
+        Bean Scene — место, где начинается
+        ваше идеальное кофейное утро.
+      </p>
+
+      <div class="socials">
+        <a href="https://facebook.com/" target="_blank" rel="noopener">f</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">in</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">ig</a>
+        <a href="https://x.com/" target="_blank" rel="noopener">tw</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>О нас</h4>
+      <ul>
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#features">Особенности</a></li>
+        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#subscribe">Новости</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Компания</h4>
+      <ul>
+        <li><a href="#about">Как мы работаем</a></li>
+        <li><a href="#features">Преимущества</a></li>
+        <li><a href="#menu">Цены</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Контакты</h4>
+      <ul>
+        <li>Астана, Казахстан</li>
+        <li>+7 700 000 00 00</li>
+        <li>beanscene@mail.com</li>
+        <li>www.beanscene.com</li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- MODAL WINDOW -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <button class="close-modal" id="close-modal">&times;</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
